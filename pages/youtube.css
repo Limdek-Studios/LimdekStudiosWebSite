@@ -77,8 +77,14 @@ p.logop {
 	background-color: #ffffff;
 }
 a.menua {
-	color: #000000;
+	color: #313131;
 	text-decoration: none;
+	display: inline-block;
+	transition: color 0.2s ease, transform 0.2s ease;
+}
+a.menua:hover {
+	color: #000000;
+	transform: scale(1.1);
 }
 p.title {
     font-size: clamp(1rem, 3vw, 3rem);
@@ -97,5 +103,11 @@ p.title {
 a.link {
     font-size: clamp(0.7rem, 2vw, 1.5rem);
     text-decoration: none;
-    color: #000000;
+    color: #313131;
+	display: inline-block;
+	transition: color 0.2s ease, transform 0.2s ease;
+}
+a.link:hover {
+	color: #000000;
+	transform: scale(1.1);
 }

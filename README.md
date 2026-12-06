@@ -6,7 +6,7 @@ Sadece iki kişiden oluşan küçük bir ekibiz. Basit yazılımlar, grafikler v
 
 ## Bağlantı
 
-[[https://faketeamstr.github.io/LimdekStudiosWebSite/](https:/](https://limdek-studios.github.io/LimdekStudiosWebSite/)
+https://limdek-studios.github.io/LimdekStudiosWebSite/
 
 Tanıtım amacıyla hazırladığımız web sitesini ziyaret edebilirsiniz.
 

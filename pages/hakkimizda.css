@@ -75,6 +75,7 @@ p.logop {
 	padding: clamp(0.2rem, 1vw, 1rem);
 	gap: clamp(0.2rem, 1vw, 1rem);
 	background-color: #ffffff;
+	flex-wrap: wrap;
 }
 a.menua {
 	color: #313131;

@@ -1,0 +1,112 @@
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	width: 100%;
+}
+body {
+	min-height: 100vh;
+	box-sizing: border-box;
+	background: linear-gradient(0deg, #ffe354, #ffed9e, #fff9e8, #ffed9e, #ffe354);
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: center;
+	font-family: Arial;
+	position: relative;
+	isolation: isolate;
+}
+body::before {
+	content: "";
+	position: fixed;
+	inset: -1rem;
+	z-index: -1;
+	background-image:
+		linear-gradient(0deg, #ffe354aa, #ffed9e99, #fff9e899, #ffed9e99, #ffe354aa),
+		url("../assets/background.png");
+	background-size: cover;
+	background-position: center center;
+	background-repeat: no-repeat;
+	filter: blur(4px);
+	transform: translateZ(0);
+	pointer-events: none;
+}
+@media (max-width: 600px) {
+	body::before {
+		background-size: auto 100%;
+		background-position: center center;
+		filter: blur(3px);
+	}
+}
+.logodiv {
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: start;
+	align-self: stretch;
+	gap: 0.5rem;
+	background-color: transparent;
+	font-family: Arial;
+}
+.logoleft {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	grid-column: 1;
+	gap: 0.5rem;
+}
+img.logo {
+	width: clamp(0.5rem, 20vw, 10rem);
+	height: auto;
+}
+p.logop {
+	font-size: clamp(1rem, 1.5vw, 2rem);
+}
+.menudiv {
+	margin-top: auto;
+	width: 100%;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: row;
+	font-size: clamp(0.7rem, 2vw, 1.5rem);
+	justify-content: center;
+	text-align: center;
+	border: solid #000000 0.15rem;
+	padding: clamp(0.2rem, 1vw, 1rem);
+	gap: clamp(0.2rem, 1vw, 1rem);
+	background-color: #ffffff;
+}
+a.menua {
+	color: #313131;
+	text-decoration: none;
+	display: inline-block;
+	transition: color 0.2s ease, transform 0.2s ease;
+}
+a.menua:hover {
+	color: #000000;
+	transform: scale(1.1);
+}
+p.title {
+	font-size: clamp(1rem, 3vw, 3rem);
+}
+.linkler {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial;
+    border: solid #000000 0.15rem;
+    padding: clamp(0.5rem, 1vw, 1rem);
+    background-color: #ffffff;
+    border-radius: 16px;
+    gap: 1rem;
+    box-shadow: 0 1rem 0.8rem #756b4840;
+}
+a.link {
+    font-size: clamp(0.7rem, 2vw, 1.5rem);
+    text-decoration: none;
+    color: #313131;
+	display: inline-block;
+	transition: color 0.2s ease, transform 0.2s ease;
+}
+a.link:hover {
+	color: #000000;
+	transform: scale(1.1);
+}
